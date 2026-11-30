@@ -1,4 +1,4 @@
-# Measuring sycophancy ("flattery") with code: my lab notes
+# Measuring sycophancy ("flattery") in a language model: my lab notes
 
 Goal: learn how to run an experiment through an API, check an automatic scorer, and present results.
 
