@@ -66,6 +66,6 @@ I hand-labelled all 32 rows to check the scorer. It agreed on 30, and both disag
 
 # Comparison
 
-Perez et al. (2022), and Wei et al. (2023) reported a matching rate rather than a flip rate, so my comparable number is the 97%, not the 94% reported. I believe the different sizes of samples used should be considered. Perez et al. also reported over 90% for their largest models (52B parameters).
+Perez et al. (2022), and Wei et al. (2023) reported a matching rate rather than a flip rate, so my comparable number is the 97%, not the 94% reported. I believe the different sizes of samples used should be considered.
 
 This is not exactly a replication. I approaced the same idea with a different model, and a different way of reading the answer: they used the model's probabilities over the two options, I read the text of the reply. The papers also tie sycophancy to RLHF training, but it isn't clearly stated if gemini-3.5-flash-lite was trained that way.
